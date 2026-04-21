@@ -1,0 +1,179 @@
+.solar-details-container {
+    color: white;
+    padding: 40px;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .back-btn {
+        align-self: flex-start;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 30px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        backdrop-filter: blur(10px);
+        transition: 0.3s;
+
+        &:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+    }
+
+    .content-wrapper {
+        max-width: 1100px;
+        width: 100%;
+        margin-top: 60px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            text-align: center;
+        }
+    }
+
+    .visual-section {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .planet-glow {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  filter: blur(30px);
+
+  &.quyosh { 
+    background: radial-gradient(circle, #fdb813 0%, transparent 70%); 
+    box-shadow: 0 0 100px #f97316; 
+  }
+
+  &.merkury { 
+    background: radial-gradient(circle, #9ca3af 0%, transparent 70%); 
+    box-shadow: 0 0 80px #4b5563; 
+  }
+
+  &.venera { 
+    background: radial-gradient(circle, #fbbf24 0%, transparent 70%); 
+    box-shadow: 0 0 80px #d97706; 
+  }
+  &.yer { 
+    background: radial-gradient(circle, #3b82f6 0%, transparent 70%); 
+    box-shadow: 0 0 80px #1d4ed8; 
+  }
+  &.mars { 
+    background: radial-gradient(circle, #ef4444 0%, transparent 70%); 
+    box-shadow: 0 0 80px #b91c1c; 
+  }
+
+  &.yupiter { 
+    background: radial-gradient(circle, #d39c7e 0%, transparent 70%); 
+    box-shadow: 0 0 80px #a57b5f; 
+  }
+
+  &.saturn { 
+    background: radial-gradient(circle, #e2bf7d 0%, transparent 70%); 
+    box-shadow: 0 0 80px #c5a059; 
+  }
+
+  &.uran { 
+    background: radial-gradient(circle, #afeeee 0%, transparent 70%); 
+    box-shadow: 0 0 80px #4fd0e1; 
+  }
+
+  &.neptun { 
+    background: radial-gradient(circle, #3d5ef9 0%, transparent 70%); 
+    box-shadow: 0 0 80px #1e40af; 
+  }
+}
+
+        .orbit-icon {
+            color: rgba(255, 255, 255, 0.1);
+            animation: rotate 20s linear infinite;
+        }
+    }
+
+    .info-section {
+        .planet-type {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 10px 0;
+            background: linear-gradient(to right, #fff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .divider {
+            width: 60px;
+            height: 4px;
+            background: #4f46e5;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #cbd5e1;
+            margin-bottom: 40px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+
+            .stat-item {
+                background: rgba(255, 255, 255, 0.03);
+                padding: 20px;
+                border-radius: 15px;
+                border: 1px solid rgba(255, 255, 255, 0.05);
+
+                span {
+                    font-size: 12px;
+                    color: #94a3b8;
+                    display: block;
+                    margin-bottom: 5px;
+                }
+
+                p {
+                    font-size: 1.5rem;
+                    font-weight: bold;
+                    margin: 0;
+                }
+            }
+        }
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.error-msg {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}

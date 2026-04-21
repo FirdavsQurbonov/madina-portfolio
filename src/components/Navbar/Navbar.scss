@@ -1,0 +1,49 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    background: rgba(5, 1, 13, 0.275);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    box-sizing: border-box;
+    .logo {
+        transform: rotate(45deg);
+        font-size: 28px;
+        font-weight: bold;
+        color: #a855f7;
+        cursor: pointer;
+    }
+
+    .links {
+        display: flex;
+        gap: 40px;
+
+        a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            opacity: 0.8;
+            transition: 0.3s;
+        }
+    }
+
+    .nav-cta {
+        padding: 10px 25px;
+        border-radius: 50px;
+        border: 1px solid #a855f7;
+        background: transparent;
+        color: white;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.3s;
+
+        &:hover {
+            background: #a855f7;
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+        }
+    }
+}

@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  color: white;
+  overflow-x: hidden;
+  background-image: url("/public/bg.png");
+  background-repeat: repeat;
+  background-size: 70%;
+  animation: bg-scroll 60s linear infinite;
+}
+
+@keyframes bg-scroll {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: 3000px 0;
+  }
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: -10%;
+  left: -10%;
+  width: 40%;
+  height: 40%;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.2) 0%, transparent 70%);
+  filter: blur(100px);
+  z-index: -1;
+}
+
+.div-for-spin {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.loading {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.loading .spinner {
+  width: 3em;
+  height: 3em;
+  border-radius: 50%;
+  border: 2px solid #444;
+  box-shadow:
+    -10px -10px 10px #6359f8,
+    0px -10px 10px 0px #9c32e2,
+    10px -10px 10px #f36896,
+    10px 0 10px #ff0b0b,
+    10px 10px 10px 0px #ff5500,
+    0 10px 10px 0px #ff9500,
+    -10px 10px 10px 0px #ffb700;
+  animation: spinner-rotate 0.7s linear infinite;
+  position: relative;
+}
+
+.loading .spinnerin {
+  border: 2px solid #444;
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}

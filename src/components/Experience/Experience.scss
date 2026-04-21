@@ -1,0 +1,66 @@
+.experience {
+    padding: 100px 80px;
+    max-width: 1420px;
+    margin: 0 auto;
+    h2 {
+        font-size: 3rem;
+        margin-bottom: 60px;
+        text-align: center;
+    }
+
+    .exp-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+    }
+
+    .exp-card {
+        cursor: pointer;
+        background: rgba(255, 255, 255, 0.02);
+        padding: 40px;
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        position: relative;
+        overflow: hidden;
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: #7c3aed;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        &:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(124, 58, 237, 0.3);
+
+            &::before {
+                opacity: 1;
+            }
+        }
+
+        .period {
+            font-size: 14px;
+            color: #a855f7;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+            color: white;
+        }
+
+        p {
+            opacity: 0.6;
+            font-size: 16px;
+        }
+    }
+}

@@ -1,0 +1,64 @@
+.contact-section {
+    padding: 120px 0;
+    display: flex;
+    justify-content: center;
+    .contact-container {
+        text-align: center;
+        padding: 80px;
+        background: radial-gradient(circle at top left, rgba(124, 58, 237, 0.1), transparent);
+        border-radius: 40px;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+        max-width: 800px;
+        width: 90%;
+
+        h2 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 40px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 50px;
+
+            a {
+                color: white;
+                transition: 0.3s;
+
+                svg {
+                    width: 32px;
+                    height: 32px;
+                }
+            }
+        }
+
+        .email-btn {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 0 auto;
+            padding: 18px 40px;
+            border-radius: 50px;
+            border: none;
+            background: #7c3aed;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.3);
+
+            &:hover {
+                box-shadow: 0 15px 40px rgba(124, 58, 237, 0.5);
+            }
+        }
+    }
+}
